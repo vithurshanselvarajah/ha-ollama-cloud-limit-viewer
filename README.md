@@ -233,13 +233,11 @@ The API key itself is not revoked by this. To remove it, open **Settings → API
 
 ## Installation
 
-### HACS (Recommended)
+### Marketplace (Recommended)
 
-1. Open HACS in Home Assistant
-2. Click the three dots menu → **Custom repositories**
-3. Add `https://github.com/vithurshanselvarajah/ha-ollama-cloud-limit-viewer` as an **Integration**
-4. Search for "Ollama Cloud Usage" and install
-5. Restart Home Assistant
+1. Open Marketplace in Home Assistant
+2. Search for Ollama Cloud Usage
+3. Click on the three dots and select install
 
 ### Manual
 
